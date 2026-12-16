@@ -1,0 +1,23 @@
+# Futures of AI
+
+Course page: <https://thecrashcourse.com/topic/futuresofai/>
+
+AI is changing FAST so rather than doing a full Crash Course series of 12+ episodes, we’ve prepared a mini-series of just the basics. Crash Course will never tell you what to think and we’re not the type of organization that responds to breaking news in real time. Instead, we’re here to offer a zoomed-out foundation upon which to base your own opinions as you continue to learn from other outlets about the world that’s changing around us.
+
+Crash Course: Futures of AI will cover:
+-What even is AI? What’s the history of this thing and how quickly has it evolved to what exists today?
+-How could AI transform society? Will AI cause the next Industrial Revolution, and what might that mean for workers and the environment?
+-How powerful could AI become? How do we measure the progression of AI? What are the consequences we’re already seeing, and what might be the future consequences of unchecked AI development?
+-How might powerful AI cause harm? We’ll touch on misinformation, surveillance, authoritarianism, and (unfortunately,) more.
+-How could AI be governed? What are the potential approaches for controlling AI both nationally and internationally?
+
+| # | Episode | Summary | Links |
+|---:|---|---|---|
+| 0 | Crash Course Preview: What are the possible Futures of AI? | Welcome to Crash Course: Futures of AI! Our host Kousha Navidar is here to guide you through the ins and outs of our potential AI futures. | [page](https://thecrashcourse.com/courses/crash-course-preview-what-are-the-possible-futures-of-ai/) · [YouTube](https://www.youtube.com/watch?v=0Y3ekwHfq5g) |
+| 1 | The History of AI Explained: Crash Course Futures of AI #1 | In 1965, Moore’s Law predicted how computers would become smaller, faster, and more powerful than ever before. But here in 2025, we’re on the brink of a new revolution – where we’re teaching those computers to think for themselves. As we look into the future we plan to share with AI, we have to think carefully about where it’s been, what it can do, and where it’s going. AI benchmarks and scaling laws help us understand what AI is, and will be, capable of. At least for now. | [page](https://thecrashcourse.com/courses/the-history-of-ai-explained-crash-course-futures-of-ai-1/) · [YouTube](https://www.youtube.com/watch?v=UFJQV5Jb0pY) |
+| 2 | How could AI transform society?: Crash Course Futures of AI #2 | AI is taking over…or is it? And what would that look like anyway? The smarter it gets, the better AI will become at doing– basically everything. That could lead us to a bright future, with booming economies and tons of free time for us human beings. But it could also lead us to something a lot darker. In order to prepare for that transition, we have to try and understand what it would really look like. | [page](https://thecrashcourse.com/courses/how-could-ai-transform-society-crash-course-futures-of-ai-2/) · [YouTube](https://www.youtube.com/watch?v=t6xLo1XYZZs) |
+| 3 | How close are we to the worst case scenario?: Crash Course Futures of AI #3 | Way back in the 1930s, Alan Turing gave us a glimpse of the power of computers with a hypothetical machine that, he said, could solve any computable problem. But that was nonsense…right? | [page](https://thecrashcourse.com/courses/how-close-are-we-to-the-worst-case-scenario-crash-course-futures-of-ai-3/) · [YouTube](https://www.youtube.com/watch?v=KwHS2t2ML9g) |
+| 4 | The Alignment Problem Explained: Crash Course Futures of AI #4 | Could a robot dedicated to a good cause end up destroying the world? Well, maybe. In this episode, we explore how powerful AI could end up causing us harm, regardless of what it’s programmed for. Between misuse by humans, alignment problems, and instrumental goals, even AI built with good intentions could end up breaking bad…unless we do something about it. | [page](https://thecrashcourse.com/courses/the-alignment-problem-explained-crash-course-futures-of-ai-4/) · [YouTube](https://www.youtube.com/watch?v=Sp3aCsQUsDc) |
+| 5 | How Should AI Be Governed?: Crash Course Futures of AI #5 | The future of AI is maybe beautiful, maybe scary, and definitely uncertain. But we do have a say in how it rolls out. From lab policies to international treaties, people all over the world are trying to figure out how to build and use AI in safe, responsible ways. But when the stakes are so high, can humanity really come together and keep AI under control? | [page](https://thecrashcourse.com/courses/how-should-ai-be-governed-crash-course-futures-of-ai-5/) · [YouTube](https://www.youtube.com/watch?v=iNdZFKfExZ8) |
+
+[← All courses](../README.md)

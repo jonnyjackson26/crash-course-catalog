@@ -1,0 +1,31 @@
+# Study Skills
+
+Course page: <https://thecrashcourse.com/topic/studyskills/>
+
+In 10 episodes, Thomas Frank teaches you study skills! Based on introductory college-level material and scientific studies, this course takes you through the tools and skills you need to get better at studying and finishing assignments in school and beyond.
+
+By the end of this course, you will be able to:
+-
+- Understand the advantages and disadvantages of different note-taking methods
+-
+- Recognize factors that inhibit productivity and solutions to get past them
+-
+- Feel better prepared to study for and take your next exam or finish your next assignment
+-
+- Analyze the connections between studying and memory, exercise, and studying
+
+| # | Episode | Summary | Links |
+|---:|---|---|---|
+| 0 | Crash Course Study Skills Preview | Welcome to Crash Course Study Skills! Over the next 10 episodes, Thomas Frank is going to help you learn to be a better student. We’ll go over study tips, note-taking, getting organized, and so much more! | [page](https://thecrashcourse.com/courses/crash-course-study-skills-preview/) · [YouTube](https://www.youtube.com/watch?v=IhuwS5ZLwKY) |
+| 1 | Taking Notes: Crash Course Study Skills #1 | The first step in honing your new study skills is to take better notes. This week Thomas will tell you everything you need to know to come to class prepared and find a note-taking system that will help you retain and review like a champ. | [page](https://thecrashcourse.com/courses/taking-notes-crash-course-study-skills-1/) · [YouTube](https://www.youtube.com/watch?v=E7CwqNHn_Ns) |
+| 2 | Reading Assignments: Crash Course Study Skills #2 | Leaving the bookstore at the beginning of the semester you’re probably wondering how the heck you’re going to get through all of that reading. Today we’re explaining how much of that reading you really need to do and the best strategies for making your way through it. | [page](https://thecrashcourse.com/courses/reading-assignments-crash-course-study-skills-2/) · [YouTube](https://www.youtube.com/watch?v=WAIUkjsZ5xQ) |
+| 3 | Memory: Crash Course Study Skills #3 | An essential part of learning and studying is remembering things, so this week Thomas explains some of how your memory works so that you can spend less time working against your memory’s limitations and more time playing to its real strengths. | [page](https://thecrashcourse.com/courses/memory-crash-course-study-skills-3/) · [YouTube](https://www.youtube.com/watch?v=SZbdK9e9bxs) |
+| 4 | Planning & Organization: Crash Course Study Skills #4 | The best way to make sure you’re making the most of the time you have is to start off well organized. This week we’re talking about planning and organizational systems and how to set yourself up for success. | [page](https://thecrashcourse.com/courses/planning-organization-crash-course-study-skills-4/) · [YouTube](https://www.youtube.com/watch?v=0AKAuRby7n8) |
+| 5 | Focus & Concentration: Crash Course Study Skills #5 | Have you ever noticed how easy it is to get distracted while studying – even when you know you really don’t have time for Facebook, Snapchat, Cookie Clicker, or whatever else is calling you? This week we’re going to help you get a better handle on your focus and concentration and how to improve those skills. | [page](https://thecrashcourse.com/courses/focus-concentration-crash-course-study-skills-5/) · [YouTube](https://www.youtube.com/watch?v=L_2JaFnkZ4o) |
+| 6 | Procrastination: Crash Course Study Skills #6 | You’re on YouTube right now, but you should probably be studying or writing that research paper. But as long as you’re here, we’re going to help you figure out how to get the better of your desire to procrastinate in the future. Just don’t forget about us when you fully master your procrastination, OK? | [page](https://thecrashcourse.com/courses/procrastination-crash-course-study-skills-6/) · [YouTube](https://www.youtube.com/watch?v=x2y_SLOvOvw) |
+| 7 | Studying for Exams: Crash Course Study Skills #7 | It turns out that saving all of your studying until after midnight on the night before your big exam is not actually a great way to prepare. Today, Thomas explains some test prep strategies that actually work. | [page](https://thecrashcourse.com/courses/studying-for-exams-crash-course-study-skills-7/) · [YouTube](https://www.youtube.com/watch?v=mLhwdITTrfE) |
+| 8 | Test Anxiety: Crash Course Study Skills #8 | Exams can be terrifying. It’s easy to feel like the weight of the world rests in these moments – like this one test determines your grades and, in turn, your whole future – even if you know, rationally, that this isn’t really the case. What’s worse is that this fear and anxiety can make you do worse on the test. So, take a deep breath, and let us walk you through some tips for beating test anxiety so that you can walk in on test day feeling refreshed and confident. | [page](https://thecrashcourse.com/courses/test-anxiety-crash-course-study-skills-8/) · [YouTube](https://www.youtube.com/watch?v=t-9cqaRJMP4) |
+| 9 | Papers & Essays: Crash Course Study Skills #9 | Writing research papers is an essential skill in your career as a student, and this week we’re going to help you do that like a pro. From figuring out where to begin, to finding the best systems, to breaking out of the “research recursion system” (maybe just figuring out what that means), we’ve got you covered. | [page](https://thecrashcourse.com/courses/papers-essays-crash-course-study-skills-9/) · [YouTube](https://www.youtube.com/watch?v=KlgR1q3UQZE) |
+| 10 | Exercise: Crash Course Study Skills #10 | We’re finally to the end of our time together here on Crash Course Study Skills, so this week we’re taking a more holistic approach to becoming the best learner you can be. Part of taking care of your brain is taking care of your whole body, of which your brain is a part. We’re wrapping up this course by outlining some good tips and tricks for maintaining a healthy body, and why it’s such an important part of being a great student. | [page](https://thecrashcourse.com/courses/exercise-crash-course-study-skills-10/) · [YouTube](https://www.youtube.com/watch?v=SQONLdb1gow) |
+
+[← All courses](../README.md)

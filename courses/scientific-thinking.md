@@ -1,0 +1,28 @@
+# Scientific Thinking
+
+Course page: <https://thecrashcourse.com/topic/scientificthinking/>
+
+Science is one of the best ways we have of understanding what’s going on around us. In Crash Course Scientific Thinking we’ll explore the foundational principles that underlie scientific thought.
+
+In 7 episodes, Crash Course Scientific Thinking will teach learners the foundational principles underlying scientific thought, pulling back the curtain on processes like peer review, interrogating what makes sources reliable (or not), unpacking how consensus is reached, and revealing how scientific understanding changes over time. Ultimately, learners will gain the ability to think more critically about the scientific information they encounter in their everyday lives.
+
+By the end of this course you will be able to:
+- Describe the dynamic, communal nature of science, articulating the roles of uncertainty and consensus.
+- Explain the role of peer review and replication in science.
+- Unpack the potential for bias and error in science and understand its self-correction mechanisms.
+- Understand the role of specialization in scientific expertise.
+- Interpret primary, secondary, and tertiary sources, and use lateral reading to verify claims.
+- Understand basic statistical language used to describe scientific findings.
+
+| # | Episode | Summary | Links |
+|---:|---|---|---|
+| 0 | Crash Course Scientific Thinking Preview | Science is one of the best ways we have of understanding what’s going on around us. In Crash Course Scientific Thinking we’ll explore the foundational principles that underlie scientific thought. | [page](https://thecrashcourse.com/courses/crash-course-scientific-thinking-preview/) · [YouTube](https://www.youtube.com/watch?v=Y45KrixWRNg) |
+| 1 | Introduction to Cognitive Bias: Crash Course Scientific Thinking #1 | Ever fallen for fake news on social media because it felt real? Or found yourself afraid to go in the ocean after watching too many videos about sharks? In this episode of Crash Course Scientific Thinking, we explore how cognitive bias shapes the way we think about the world, and how scientific thinking can help us overcome it. | [page](https://thecrashcourse.com/courses/introduction-to-cognitive-bias-crash-course-scientific-thinking-1/) · [YouTube](https://www.youtube.com/watch?v=d2r7Bk1NlgU) |
+| 2 | Statistical Thinking in Science: Crash Course Scientific Thinking #2 | We’re all gonna die someday. But can statistics help us know when? In this episode of Crash Course Scientific Thinking, we’ll learn how to interpret the statistics we see in our daily lives. And we’ll explore why we need stats to make informed judgments, be more precise about what we don’t know, and get closer to what we can know. | [page](https://thecrashcourse.com/courses/statistical-thinking-in-science-crash-course-scientific-thinking-2/) · [YouTube](https://www.youtube.com/watch?v=Lw4oMXTEAkw) |
+| 3 | How Does Science Really Work? The Myth of the Great Experiment: Crash Course Scientific Thinking #3 | Sometimes experiments radically change our understanding of the world. But there’s much more to them than singular scientists. In this episode of Crash Course Scientific Thinking, we’ll learn why Louis Pasteur wasn’t a lone genius, and why it’s very difficult to design a study that gets us closer to the truth. | [page](https://thecrashcourse.com/courses/how-does-science-really-work-the-myth-of-the-great-experiment-crash-course-scientific-thinking-3/) · [YouTube](https://www.youtube.com/watch?v=ba1YKP28RKY) |
+| 4 | Peer Review and the Quest for Truth: Crash Course Scientific Thinking #4 | In 2010, a NASA-backed study boldly announced that we’d found alien life right here on Earth. So where are all these aliens? In this episode of Crash Course Scientific Thinking, we search for the truth and learn how science is an ongoing quest for knowledge that double-checks itself through peer review. | [page](https://thecrashcourse.com/courses/peer-review-and-the-quest-for-truth-crash-course-scientific-thinking-4/) · [YouTube](https://www.youtube.com/watch?v=qsgjKBvxnYA) |
+| 5 | How Scientists Build Consensus: Crash Course Scientific Thinking #5 | Why is there consensus around atoms existing, but not around if chocolate is good for you? In this episode of Crash Course Scientific Thinking, we’ll explore why there are still things we don’t know about topics we know a lot about, and why scientific consensus is the closest thing to “the truth.” | [page](https://thecrashcourse.com/courses/how-scientists-build-consensus-crash-course-scientific-thinking-5/) · [YouTube](https://www.youtube.com/watch?v=9wSAeV0xX0M) |
+| 6 | Evaluating Sources & Fact Checking : Crash Course Scientific Thinking #6 | Are you consuming a credit card’s worth of misinformation every week? In this episode of Crash Course Scientific Thinking, we’ll learn how to check facts and evaluate sources, so we can figure out what science coverage to believe, and what to ignore. | [page](https://thecrashcourse.com/courses/evaluating-sources-fact-checking-crash-course-scientific-thinking-6/) · [YouTube](https://www.youtube.com/watch?v=Fm0MpfKIs5w) |
+| 7 | What Happens When Science Clashes with the Public?: Crash Course Scientific Thinking #7 | We know smoking causes cancer. But the journey to that knowledge is way wilder than you think. In our last episode of Crash Course Scientific Thinking, we’ll explore what happens when scientific research clashes with public opinion, individual values, and corporate interests. | [page](https://thecrashcourse.com/courses/what-happens-when-science-clashes-with-the-public-crash-course-scientific-thinking-7/) · [YouTube](https://www.youtube.com/watch?v=NaMcw8_10Yg) |
+
+[← All courses](../README.md)
